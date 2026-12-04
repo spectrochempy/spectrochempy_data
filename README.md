@@ -46,6 +46,10 @@ Report problems or request data via [GitHub Issues](https://github.com/spectroch
 
 ## Credits
 
+- [OpenSpecy HDPE Raman spectrum](testdata/ramandata/openspecy/README.md) — Horiba Scientific via OpenSpecy, CC BY 4.0.
+
+- [Hoyer and Hess Raman data](testdata/ramandata/hoyer_hess_2024/README.md) — Zenodo DOI [10.5281/zenodo.13929684](https://doi.org/10.5281/zenodo.13929684), CC BY-SA 4.0.
+
 - `ramandata/wire` files — [py-wdf-reader](https://github.com/alchem0x2A/py-wdf-reader) (MIT License)
 - `als2004dataset.mat` — [MCR datasets](https://www.cid.csic.es/homes/rtaqam/tmp/WEB_MCR/download_datasets.html)
 - `high_speed.srs` — provided by @Micsyl ([discussion #715](https://github.com/spectrochempy/spectrochempy/discussions/715))
