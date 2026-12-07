@@ -1,3 +1,7 @@
-files: []
+files:
+- example-data.sha256
+- PROVENANCE.md
 folders:
+- jeol
 - bruker
+- nmrpipe

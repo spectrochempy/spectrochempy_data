@@ -1,14 +1,14 @@
 files:
-- acqu2s
 - diff.xml
+- diffParOut
+- difflist
 - acqu
 - acqus
-- diffHistory.txt
 - fq1list
-- diffParOut
-- ser
-- difflist
-- pulseprogram
+- diffHistory.txt
 - acqu2
+- pulseprogram
+- ser
+- acqu2s
 folders:
 - pdata

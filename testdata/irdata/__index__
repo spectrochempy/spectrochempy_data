@@ -1,11 +1,15 @@
 files:
-- nh4y-activation.spg
-- CO@Mo_Al2O3.SPG
+- CO@Mo_Al2O3_README.md
+- CO@Mo_Al2O3_raw.SPG
 - IR.CSV
+- CO@Mo_Al2O3.SPG
+- nh4y-activation.spg
+- CO@Mo_Al2O3_pressures.csv
 folders:
-- OPUS
-- omnic_series
-- carroucell_samp
 - perkinelmer
 - interferogram
 - subdir
+- carroucell_samp
+- 2dir
+- OPUS
+- omnic_series

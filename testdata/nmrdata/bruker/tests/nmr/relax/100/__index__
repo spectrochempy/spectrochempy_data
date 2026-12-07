@@ -1,10 +1,10 @@
 files:
-- acqu2s
 - acqu
 - acqus
-- ser
-- pulseprogram
 - vdlist
 - acqu2
+- pulseprogram
+- ser
+- acqu2s
 folders:
 - pdata

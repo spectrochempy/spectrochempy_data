@@ -1,7 +1,7 @@
 files:
-- fid
 - acqu
 - acqus
+- fid
 - pulseprogram
 folders:
 - pdata

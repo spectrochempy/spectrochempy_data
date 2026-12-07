@@ -9,7 +9,7 @@ it is not a determination that reuse is prohibited.
 
 Christian Fernandez has confirmed LCS provenance for the IR/OMNIC, Raman LabSpec,
 AGIR, DSC, MS and CP NMR datasets, subsequently also confirming OPUS and
-`wodger.spg` and the `topspin_1d`, `topspin_2d` and `relax` measurements, and
+`wodger.spg` and the `topspin_1d`, `topspin_2d` and `relax/100` measurements, and
 selected the
 [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
 for the LCS data. The covered scope is defined below. SRS files are pending
@@ -35,9 +35,12 @@ dataset is unchanged. Except where noted below, individual measurement authors
 have not yet been recorded in this register; the collective LCS attribution
 does not assign authorship to the person who committed the files.
 
-For the `topspin_1d`, `topspin_2d` and `relax` measurements, Christian Fernandez
+For the `topspin_1d`, `topspin_2d` and `relax/100` measurements, Christian Fernandez
 has explicitly confirmed that he created them. Attribute these measurements to
 **Christian Fernandez, LCS**, with the repository and CC BY 4.0 links above.
+The PEG 600 PFG acquisition `relax/102` is authored by **Cassandre Kouvatas**,
+not Christian Fernandez. The maintainer confirms CC BY 4.0 for this acquisition
+on 24 November 2026; see its provenance clarification below.
 
 ### Covered files
 
@@ -57,7 +60,8 @@ update; placing a file in one of these directories does not establish its rights
 | CP NMR | `nmrdata/bruker/tests/nmr/CP/` | Generated `__index__` files |
 | TopSpin 1D NMR measurements and parameters | `nmrdata/bruker/tests/nmr/topspin_1d/` | Generated `__index__` files and `1/pulseprogram` |
 | TopSpin 2D NMR measurements and parameters | `nmrdata/bruker/tests/nmr/topspin_2d/` | Generated `__index__` files and `1/pulseprogram` |
-| NMR relaxation/diffusion measurements and parameters | `nmrdata/bruker/tests/nmr/relax/` | Generated `__index__` files and all `pulseprogram` files |
+| NMR relaxation/diffusion measurements and parameters | `nmrdata/bruker/tests/nmr/relax/100/` | Generated `__index__` files and all `pulseprogram` files |
+| PEG 600 PFG measurements and parameters | `nmrdata/bruker/tests/nmr/relax/102/` | Generated `__index__` files and all `pulseprogram` files |
 | IR spectra | `irdata/CO@Mo_Al2O3.SPG`, `irdata/IR.CSV`, `irdata/nh4y-activation.spg` | None |
 | IR carroucell measurements | `irdata/carroucell_samp/` | Generated `__index__` files |
 | IR interferograms and spectra | `irdata/interferogram/` | Generated `__index__` files |
@@ -75,6 +79,13 @@ in SpectroChemPy tests must also carry the attribution. The copy at
 `f49dd8d4fe77a0811037417ab7dd12fb250d5ccb` is byte-identical to this dataset
 (SHA-256 `c0caef3b5603a6920c3fbd0bad976718b9af5e32e098492b01704ef9ddd0ce15`).
 No licence is assigned here to index files, repository scripts or documentation.
+
+## Additional dataset notices
+
+- [CO adsorption on Mo/Al₂O₃](irdata/CO@Mo_Al2O3_README.md): provenance of the raw OMNIC series and pressure table, and preparation of the difference spectra. The historical IR entry above names the difference file only. The notice records A. Travert’s agreement to publish the raw series and table.
+- [Silicalite 2D IR](irdata/2dir/README.md): source, preparation and licence of the 2D IR example.
+- [NMR example provenance](nmrdata/PROVENANCE.md): per-acquisition attribution, scope, and the PEG 600 PFG clarification for `relax/102`. See also the [PST-5 aluminium-27 MQMAS notice](nmrdata/bruker/tests/nmr/MQMAS_27AL_PST5/README.md).
+- [OpenSpecy HDPE](ramandata/openspecy/README.md) and [Hoyer–Hess Raman data](ramandata/hoyer_hess_2024/README.md): sources and terms for the respective Raman examples.
 
 ## SRS files — clarification requested
 
@@ -105,7 +116,7 @@ are evidence to investigate, not a substitute for applicable licence terms.
 | `matlabdata/dso.mat` | Embedded metadata records an SPG import by `traverta`, with Mo/SiO2 spectra acquired in 2016 | Ask Arnaud to confirm LCS origin and the source/transformations |
 | `nmrdata/bruker/tests/nmr/cadmium/`, `nmrdata/bruker/tests/nmr/h3po4/` | Readmes cite Tübingen; both `acqus` files contain `OWNER= PUBLIC DOMAIN` | Confirm the scope of that declaration for the whole experiment; source site timed out |
 | `nmrdata/bruker/tests/nmr/topspin_1d/1/pulseprogram` | Christian Fernandez confirms authorship of the experiment; the stored program names `zg.lcs`, `Author: C.FERNANDEZ`, and includes Bruker support code | Review rights in the combined program text separately from the now-confirmed LCS measurements |
-| `nmrdata/bruker/tests/nmr/topspin_2d/1/pulseprogram`, `nmrdata/bruker/tests/nmr/relax/100/pulseprogram`, `nmrdata/bruker/tests/nmr/relax/102/pulseprogram` | Measurements confirmed as Christian Fernandez's LCS data; included program text contains third-party references | Review program rights separately from the measurement licence |
+| `nmrdata/bruker/tests/nmr/topspin_2d/1/pulseprogram`, `nmrdata/bruker/tests/nmr/relax/100/pulseprogram`, `nmrdata/bruker/tests/nmr/relax/102/pulseprogram` | Christian Fernandez acquired the TopSpin 2D and `relax/100` measurements; Cassandre Kouvatas acquired `relax/102`. The programs contain third-party references | Review program rights separately from the measurement licence |
 | `nmrdata/bruker/tests/nmr/exam2d_HC/`, `nmrdata/bruker/tests/nmr/exam2d_HH/` | Christian Fernandez confirms these examples came with TopSpin; original distribution terms are unavailable | Replacement by the CC0 NMRXiv candidates below is preferred, subject to reader/test validation; existing files are not relicensed |
 | `galacticdata/`, except `2024-11-22-SPC_1661.spc` | 23 SPC files match same-named hySpc.read.spc Git blobs; source and conflicting licence descriptions detailed below | Resolve rights for original SDK/example data, rather than assigning a software licence automatically |
 | `galacticdata/2024-11-22-SPC_1661.spc` | Added in commit `83381ea`; not matched to the examined hySpc.read.spc files | Ask Christian for the source and permission |
@@ -238,10 +249,21 @@ Paths here are relative to `nmrdata/bruker/tests/nmr/`:
   redistribution terms or explicit permission covering these files. Distribution
   with TopSpin does not by itself establish permission to redistribute them in
   an open-source data repository. These datasets remain outside the LCS grant.
-- `relax/100` and `relax/102` contain pulse programs with multiple author or
-  vendor references. Christian Fernandez confirms that he created the
-  measurements, now included in the LCS scope. The pulse programs remain
-  excluded pending clarification of their own redistribution terms.
+- `relax/100` contains a pulse program with multiple author or vendor
+  references. Christian Fernandez confirms that he created this measurement,
+  now included in the LCS scope. Its pulse program remains excluded pending
+  clarification of its own redistribution terms.
+- **Correction, 24 November 2026 — PEG 600 PFG `relax/102`:** Christian
+  Fernandez states that he did not create this measurement and identifies
+  Cassandre Kouvatas as the author. The original acquisition path
+  contains `Cassandre/13C_PEG600_8mm_diff/102`; `auditp.txt` records acquisition
+  on 16 June 2023 under the shared account `nmr@lcs175n`, and reprocessing
+  on 30 June under the `Cassandre` Windows account. The files were imported by Christian Fernandez in data PR #22 on 5 July
+  2023, which establishes repository contribution, not measurement authorship.
+  The maintainer confirms the author as Cassandre Kouvatas and the licence
+  as CC BY 4.0, the same as his files. Credit Cassandre Kouvatas. The earlier
+  attribution to Christian Fernandez is withdrawn. Pulse-program text remains
+  excluded from the measurement licence.
 
 For these experiments, distinguish rights in measurement data from rights in
 included pulse-program code; an LCS measurement confirmation alone should not
